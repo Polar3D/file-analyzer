@@ -128,6 +128,10 @@ await analyzer.isValid3mf(file);
 
 MIT © Polar3D
 
+## Credits
+
+Built with ❤️ by [Polar3D](https://polar3d.com) for the 3D printing community.
+
 ## Links
 
 - [GitHub](https://github.com/Polar3D/file-analyzer)
