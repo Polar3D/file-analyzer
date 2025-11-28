@@ -1,6 +1,6 @@
 {
   "name": "@polar3d/file-analyzer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Analyze 3D printing files (STL, 3MF, GCODE, GX) to extract metadata like printer compatibility, layers, filament info, and slicer details",
   "main": "dist/index.cjs",
   "module": "dist/index.mjs",
